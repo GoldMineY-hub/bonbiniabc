@@ -156,7 +156,8 @@
 </header>
 
 <main>
-  <div class="article">
+  <header class="article-hero">
+    <div class="hero-inner">
     <nav class="breadcrumbs" aria-label="Kruimelpad">
       <ol>
         <li><a href="/">Home</a></li>
@@ -164,27 +165,23 @@
         <li aria-current="page">ED-card Aruba</li>
       </ol>
     </nav>
-
+      <span class="pill">Aruba · Inreizen</span>
     <h1>ED-card Aruba: zo vul je hem in en dit kost het</h1>
-    <div class="meta">
+      <div class="byline">
+        <span class="avatars" aria-hidden="true"><span>R</span><span>M</span></span>
+        <span><strong>Riley en Mirjela</strong>, van Kòrsou</span>
+        <span class="dot" aria-hidden="true">•</span>
+        <span>Leestijd 5 minuten</span>
+      </div>
       <span class="checked">✓ Gecontroleerd op 6 december 2026</span>
-      <span>Door Riley en Mirjela, van Kòrsou</span>
-      <span>Leestijd 5 minuten</span>
     </div>
+  </header>
 
-    <div class="answer">
-      <h2>Kort antwoord</h2>
-      <ul>
-        <li>Iedereen die naar Aruba vliegt moet vooraf de <strong>online ED-card</strong> invullen, ook baby's en kinderen.</li>
-        <li>De ED-card zelf is <strong>gratis</strong>. Wel betaal je <strong>$20 sustainability fee</strong> per persoon vanaf 8 jaar.</li>
-        <li>Je kunt hem <strong>maximaal 7 dagen voor vertrek</strong> invullen, alleen via <strong>edcardaruba.aw</strong>.</li>
-        <li>Betalen kan alleen met <strong>creditcard</strong> (Visa, Mastercard of Discover). iDEAL en contant werken niet.</li>
-      </ul>
-    </div>
-
-    <nav class="toc" aria-label="In dit artikel">
-      <h2>In dit artikel</h2>
-      <ol>
+  <div class="article-layout">
+    <aside class="toc-aside" aria-label="In dit artikel">
+      <nav class="toc">
+        <h2>In dit artikel</h2>
+        <ol>
         <li><a href="#wat-is-het">Wat is de ED-card?</a></li>
         <li><a href="#wie">Wie moet hem invullen?</a></li>
         <li><a href="#kosten">Wat kost de ED-card?</a></li>
@@ -194,7 +191,34 @@
         <li><a href="#nepsites">Pas op voor nepsites</a></li>
         <li><a href="#vragen">Veelgestelde vragen</a></li>
       </ol>
-    </nav>
+      </nav>
+    </aside>
+
+    <article class="article">
+      <section class="keyfacts" aria-labelledby="kort">
+        <h2 id="kort">Kort antwoord</h2>
+        <div class="facts">
+          <div class="fact"><strong>Verplicht</strong><span>voor iedereen, ook kinderen</span></div>
+          <div class="fact"><strong>Gratis</strong><span>het formulier zelf</span></div>
+          <div class="fact"><strong>$20</strong><span>fee vanaf 8 jaar</span></div>
+          <div class="fact"><strong>7 dagen</strong><span>vooraf, eerder kan niet</span></div>
+        </div>
+        <p>Alleen via <strong>edcardaruba.aw</strong>. Betalen gaat met een <strong>creditcard</strong>, iDEAL en contant werken niet.</p>
+      </section>
+
+      <details class="toc-mobile">
+        <summary>In dit artikel</summary>
+        <ol>
+        <li><a href="#wat-is-het">Wat is de ED-card?</a></li>
+        <li><a href="#wie">Wie moet hem invullen?</a></li>
+        <li><a href="#kosten">Wat kost de ED-card?</a></li>
+        <li><a href="#wanneer">Wanneer vul je hem in?</a></li>
+        <li><a href="#stappen">Stap voor stap invullen</a></li>
+        <li><a href="#fout">Fout gemaakt? Zo los je het op</a></li>
+        <li><a href="#nepsites">Pas op voor nepsites</a></li>
+        <li><a href="#vragen">Veelgestelde vragen</a></li>
+      </ol>
+      </details>
 
     <h2 id="wat-is-het">Wat is de ED-card?</h2>
     <p>ED staat voor <em>Embarkation and Disembarkation</em>, oftewel instappen en uitstappen. Het is het verplichte online inreisformulier van Aruba. Vroeger kreeg je een papieren kaartje in het vliegtuig, nu vul je alles vooraf thuis in.</p>
@@ -211,9 +235,9 @@
       <table>
         <thead><tr><th>Wie</th><th>ED-card</th><th>Sustainability fee</th></tr></thead>
         <tbody>
-          <tr><td>Volwassenen en kinderen vanaf 8 jaar</td><td>Gratis</td><td class="num">$20 p.p.</td></tr>
-          <tr><td>Kinderen onder de 8 jaar</td><td>Gratis</td><td class="num">$0</td></tr>
-          <tr><td>Inwoners van Aruba</td><td>Gratis</td><td class="num">$0</td></tr>
+          <tr><td data-label="Wie">Volwassenen en kinderen vanaf 8 jaar</td><td data-label="ED-card">Gratis</td><td class="num" data-label="Sustainability fee">$20 p.p.</td></tr>
+          <tr><td data-label="Wie">Kinderen onder de 8 jaar</td><td data-label="ED-card">Gratis</td><td class="num" data-label="Sustainability fee">$0</td></tr>
+          <tr><td data-label="Wie">Inwoners van Aruba</td><td data-label="ED-card">Gratis</td><td class="num" data-label="Sustainability fee">$0</td></tr>
         </tbody>
       </table>
     </div>
@@ -317,6 +341,7 @@
       <a href="/toeristenbelasting-bonaire/"><small>Bonaire</small>Toeristenbelasting en STINAPA</a>
       <a href="/aruba-bonaire-of-curacao/"><small>Eiland kiezen</small>Aruba, Bonaire of Curaçao?</a>
     </div>
+    </article>
   </div>
 </main>
 

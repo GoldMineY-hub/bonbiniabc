@@ -171,7 +171,8 @@
 </header>
 
 <main>
-  <div class="article">
+  <header class="article-hero">
+    <div class="hero-inner">
     <nav class="breadcrumbs" aria-label="Kruimelpad">
       <ol>
         <li><a href="/">Home</a></li>
@@ -179,27 +180,23 @@
         <li aria-current="page">DI-card Curaçao</li>
       </ol>
     </nav>
-
+      <span class="pill">Curaçao · Inreizen</span>
     <h1>DI-card Curaçao: gratis invullen en nepsites herkennen</h1>
-    <div class="meta">
+      <div class="byline">
+        <span class="avatars" aria-hidden="true"><span>R</span><span>M</span></span>
+        <span><strong>Riley en Mirjela</strong>, van Kòrsou</span>
+        <span class="dot" aria-hidden="true">•</span>
+        <span>Leestijd 5 minuten</span>
+      </div>
       <span class="checked">✓ Gecontroleerd op 6 december 2026</span>
-      <span>Door Riley en Mirjela, van Kòrsou</span>
-      <span>Leestijd 5 minuten</span>
     </div>
+  </header>
 
-    <div class="answer">
-      <h2>Kort antwoord</h2>
-      <ul>
-        <li>Iedereen die naar Curaçao vliegt en er niet woont, vult vooraf de <strong>Digital Immigration Card</strong> in. Ook kinderen.</li>
-        <li>De DI-card is <strong>helemaal gratis</strong>. Betaal je ergens geld voor? Dan zit je op een nepsite.</li>
-        <li>Invullen kan <strong>vanaf 7 dagen voor vertrek</strong> tot uiterlijk <strong>een uur voor aankomst</strong>.</li>
-        <li>De enige officiële website is <strong>dicardcuracao.com</strong>.</li>
-      </ul>
-    </div>
-
-    <nav class="toc" aria-label="In dit artikel">
-      <h2>In dit artikel</h2>
-      <ol>
+  <div class="article-layout">
+    <aside class="toc-aside" aria-label="In dit artikel">
+      <nav class="toc">
+        <h2>In dit artikel</h2>
+        <ol>
         <li><a href="#wat-is-het">Wat is de DI-card?</a></li>
         <li><a href="#wie">Wie moet hem invullen?</a></li>
         <li><a href="#geboren">Geboren op Curaçao, maar woon je in Nederland?</a></li>
@@ -209,7 +206,34 @@
         <li><a href="#nepsites">Pas op voor nepsites</a></li>
         <li><a href="#vragen">Veelgestelde vragen</a></li>
       </ol>
-    </nav>
+      </nav>
+    </aside>
+
+    <article class="article">
+      <section class="keyfacts" aria-labelledby="kort">
+        <h2 id="kort">Kort antwoord</h2>
+        <div class="facts">
+          <div class="fact"><strong>Verplicht</strong><span>voor iedereen, ook kinderen</span></div>
+          <div class="fact"><strong>Gratis</strong><span>altijd, betaal nooit</span></div>
+          <div class="fact"><strong>7 dagen</strong><span>vooraf kun je beginnen</span></div>
+          <div class="fact"><strong>1 uur</strong><span>voor aankomst uiterlijk</span></div>
+        </div>
+        <p>Alleen via <strong>dicardcuracao.com</strong>. Vraagt een website geld? Dan zit je op een nepsite.</p>
+      </section>
+
+      <details class="toc-mobile">
+        <summary>In dit artikel</summary>
+        <ol>
+        <li><a href="#wat-is-het">Wat is de DI-card?</a></li>
+        <li><a href="#wie">Wie moet hem invullen?</a></li>
+        <li><a href="#geboren">Geboren op Curaçao, maar woon je in Nederland?</a></li>
+        <li><a href="#wanneer">Wanneer vul je hem in?</a></li>
+        <li><a href="#stappen">Stap voor stap invullen</a></li>
+        <li><a href="#wijzigen">Fout gemaakt of vlucht gemist?</a></li>
+        <li><a href="#nepsites">Pas op voor nepsites</a></li>
+        <li><a href="#vragen">Veelgestelde vragen</a></li>
+      </ol>
+      </details>
 
     <h2 id="wat-is-het">Wat is de DI-card?</h2>
     <p>DI staat voor <em>Digital Immigration Card</em>. Het is het online inreisformulier van Curaçao. Vroeger kreeg je in het vliegtuig een papieren kaartje dat je met een pen invulde. Nu doe je dat thuis op je telefoon of laptop.</p>
@@ -230,9 +254,9 @@
       <table>
         <thead><tr><th>Moment</th><th>Wat kan er</th></tr></thead>
         <tbody>
-          <tr><td>Meer dan 7 dagen voor vertrek</td><td>Nog niet mogelijk</td></tr>
-          <tr><td>Vanaf 7 dagen voor vertrek</td><td>Invullen kan</td></tr>
-          <tr><td>Uiterlijk 1 uur voor aankomst</td><td>Laatste moment</td></tr>
+          <tr><td data-label="Moment">Meer dan 7 dagen voor vertrek</td><td data-label="Wat kan er">Nog niet mogelijk</td></tr>
+          <tr><td data-label="Moment">Vanaf 7 dagen voor vertrek</td><td data-label="Wat kan er">Invullen kan</td></tr>
+          <tr><td data-label="Moment">Uiterlijk 1 uur voor aankomst</td><td data-label="Wat kan er">Laatste moment</td></tr>
         </tbody>
       </table>
     </div>
@@ -323,6 +347,7 @@
       <a href="/toeristenbelasting-bonaire/"><small>Bonaire</small>Toeristenbelasting en STINAPA</a>
       <a href="/aruba-bonaire-of-curacao/"><small>Eiland kiezen</small>Aruba, Bonaire of Curaçao?</a>
     </div>
+    </article>
   </div>
 </main>
 

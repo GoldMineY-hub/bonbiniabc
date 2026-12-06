@@ -163,7 +163,8 @@
 </header>
 
 <main>
-  <div class="article">
+  <header class="article-hero">
+    <div class="hero-inner">
     <nav class="breadcrumbs" aria-label="Kruimelpad">
       <ol>
         <li><a href="/">Home</a></li>
@@ -171,27 +172,23 @@
         <li aria-current="page">Toeristenbelasting Bonaire</li>
       </ol>
     </nav>
-
+      <span class="pill">Bonaire · Inreizen</span>
     <h1>Toeristenbelasting Bonaire: entry tax en STINAPA nature fee</h1>
-    <div class="meta">
+      <div class="byline">
+        <span class="avatars" aria-hidden="true"><span>R</span><span>M</span></span>
+        <span><strong>Riley en Mirjela</strong>, van Kòrsou</span>
+        <span class="dot" aria-hidden="true">•</span>
+        <span>Leestijd 6 minuten</span>
+      </div>
       <span class="checked">✓ Gecontroleerd op 6 december 2026</span>
-      <span>Door Riley en Mirjela, van Kòrsou</span>
-      <span>Leestijd 6 minuten</span>
     </div>
+  </header>
 
-    <div class="answer">
-      <h2>Kort antwoord</h2>
-      <ul>
-        <li>Op Bonaire betaal je twee dingen: de <strong>visitor entry tax</strong> en de <strong>STINAPA nature fee</strong>.</li>
-        <li><strong>Entry tax:</strong> $75 per persoon, per bezoek. Voor kinderen tot en met 12 jaar is het $10.</li>
-        <li><strong>Nature fee:</strong> $40 per persoon vanaf 13 jaar, als je de zee in gaat of naar Washington Slagbaai wilt. Geldig voor het hele kalenderjaar.</li>
-        <li>Betaal allebei vooraf online. Voor de entry tax kan dat met <strong>iDEAL</strong>.</li>
-      </ul>
-    </div>
-
-    <nav class="toc" aria-label="In dit artikel">
-      <h2>In dit artikel</h2>
-      <ol>
+  <div class="article-layout">
+    <aside class="toc-aside" aria-label="In dit artikel">
+      <nav class="toc">
+        <h2>In dit artikel</h2>
+        <ol>
         <li><a href="#overzicht">Twee bijdragen in één overzicht</a></li>
         <li><a href="#entry-tax">Visitor entry tax: $75 per bezoek</a></li>
         <li><a href="#nature-fee">STINAPA nature fee: $40 per jaar</a></li>
@@ -200,7 +197,33 @@
         <li><a href="#nepsites">Alleen de officiële websites</a></li>
         <li><a href="#vragen">Veelgestelde vragen</a></li>
       </ol>
-    </nav>
+      </nav>
+    </aside>
+
+    <article class="article">
+      <section class="keyfacts" aria-labelledby="kort">
+        <h2 id="kort">Kort antwoord</h2>
+        <div class="facts">
+          <div class="fact"><strong>$75</strong><span>entry tax per bezoek</span></div>
+          <div class="fact"><strong>$10</strong><span>kinderen t/m 12 jaar</span></div>
+          <div class="fact"><strong>$40</strong><span>nature fee per jaar</span></div>
+          <div class="fact"><strong>iDEAL</strong><span>betalen kan vooraf</span></div>
+        </div>
+        <p>De <strong>nature fee</strong> betaal je als je de zee in gaat of naar Washington Slagbaai gaat. Kinderen onder de 13 betalen die niet.</p>
+      </section>
+
+      <details class="toc-mobile">
+        <summary>In dit artikel</summary>
+        <ol>
+        <li><a href="#overzicht">Twee bijdragen in één overzicht</a></li>
+        <li><a href="#entry-tax">Visitor entry tax: $75 per bezoek</a></li>
+        <li><a href="#nature-fee">STINAPA nature fee: $40 per jaar</a></li>
+        <li><a href="#rekenvoorbeeld">Rekenvoorbeeld voor een gezin</a></li>
+        <li><a href="#eilandskinderen">Geboren op een van de eilanden?</a></li>
+        <li><a href="#nepsites">Alleen de officiële websites</a></li>
+        <li><a href="#vragen">Veelgestelde vragen</a></li>
+      </ol>
+      </details>
 
     <h2 id="overzicht">Twee bijdragen in één overzicht</h2>
     <p>Veel mensen halen de twee door elkaar. Het zijn echt twee aparte betalingen, bij twee verschillende organisaties:</p>
@@ -208,11 +231,11 @@
       <table>
         <thead><tr><th></th><th>Visitor entry tax</th><th>STINAPA nature fee</th></tr></thead>
         <tbody>
-          <tr><td><strong>Wie int het</strong></td><td>Openbaar Lichaam Bonaire</td><td>STINAPA (beheert de natuurparken)</td></tr>
-          <tr><td><strong>Bedrag</strong></td><td class="num">$75 p.p. (t/m 12 jaar: $10)</td><td class="num">$40 p.p. (onder 13: gratis)</td></tr>
-          <tr><td><strong>Wie betaalt</strong></td><td>Elke bezoeker</td><td>Wie de zee in gaat of naar Washington Slagbaai gaat</td></tr>
-          <tr><td><strong>Geldig</strong></td><td>Per bezoek</td><td>Per kalenderjaar (jan t/m dec)</td></tr>
-          <tr><td><strong>Officiële website</strong></td><td>tourismtax.bonairegov.com</td><td>bonairenaturefee.org</td></tr>
+          <tr><td data-label=""><strong>Wie int het</strong></td><td data-label="Visitor entry tax">Openbaar Lichaam Bonaire</td><td data-label="STINAPA nature fee">STINAPA (beheert de natuurparken)</td></tr>
+          <tr><td data-label=""><strong>Bedrag</strong></td><td class="num" data-label="Visitor entry tax">$75 p.p. (t/m 12 jaar: $10)</td><td class="num" data-label="STINAPA nature fee">$40 p.p. (onder 13: gratis)</td></tr>
+          <tr><td data-label=""><strong>Wie betaalt</strong></td><td data-label="Visitor entry tax">Elke bezoeker</td><td data-label="STINAPA nature fee">Wie de zee in gaat of naar Washington Slagbaai gaat</td></tr>
+          <tr><td data-label=""><strong>Geldig</strong></td><td data-label="Visitor entry tax">Per bezoek</td><td data-label="STINAPA nature fee">Per kalenderjaar (jan t/m dec)</td></tr>
+          <tr><td data-label=""><strong>Officiële website</strong></td><td data-label="Visitor entry tax">tourismtax.bonairegov.com</td><td data-label="STINAPA nature fee">bonairenaturefee.org</td></tr>
         </tbody>
       </table>
     </div>
@@ -254,11 +277,11 @@
       <table>
         <thead><tr><th>Wie</th><th>Entry tax</th><th>Nature fee</th><th>Totaal</th></tr></thead>
         <tbody>
-          <tr><td>Ouder 1</td><td>$75</td><td>$40</td><td class="num">$115</td></tr>
-          <tr><td>Ouder 2</td><td>$75</td><td>$40</td><td class="num">$115</td></tr>
-          <tr><td>Kind van 14</td><td>$75</td><td>$40</td><td class="num">$115</td></tr>
-          <tr><td>Kind van 10</td><td>$10</td><td>$0</td><td class="num">$10</td></tr>
-          <tr><td><strong>Samen</strong></td><td><strong>$235</strong></td><td><strong>$120</strong></td><td class="num">$355</td></tr>
+          <tr><td data-label="Wie">Ouder 1</td><td data-label="Entry tax">$75</td><td data-label="Nature fee">$40</td><td class="num" data-label="Totaal">$115</td></tr>
+          <tr><td data-label="Wie">Ouder 2</td><td data-label="Entry tax">$75</td><td data-label="Nature fee">$40</td><td class="num" data-label="Totaal">$115</td></tr>
+          <tr><td data-label="Wie">Kind van 14</td><td data-label="Entry tax">$75</td><td data-label="Nature fee">$40</td><td class="num" data-label="Totaal">$115</td></tr>
+          <tr><td data-label="Wie">Kind van 10</td><td data-label="Entry tax">$10</td><td data-label="Nature fee">$0</td><td class="num" data-label="Totaal">$10</td></tr>
+          <tr><td data-label="Wie"><strong>Samen</strong></td><td data-label="Entry tax"><strong>$235</strong></td><td data-label="Nature fee"><strong>$120</strong></td><td class="num" data-label="Totaal">$355</td></tr>
         </tbody>
       </table>
     </div>
@@ -337,6 +360,7 @@
       <a href="/di-card-curacao/"><small>Curaçao</small>DI-card invullen</a>
       <a href="/aruba-bonaire-of-curacao/"><small>Eiland kiezen</small>Aruba, Bonaire of Curaçao?</a>
     </div>
+    </article>
   </div>
 </main>
 
