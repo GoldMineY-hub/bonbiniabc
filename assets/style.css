@@ -444,3 +444,14 @@ td.num { white-space: nowrap; font-weight: 800; color: var(--sea-dark); }
 .soon { margin-top: 40px; background: var(--card); border: 1px dashed #CBD5E1; border-radius: 18px; padding: 22px 26px; }
 .soon h2 { font-size: 1.2rem; margin: 0 0 10px; }
 .soon ul { margin: 0; padding-left: 1.2em; color: var(--muted); display: grid; gap: 4px; }
+.choice-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 18px 0 8px; }
+.choice { background: var(--card); border: 1px solid var(--line); border-top: 5px solid var(--sea); border-radius: 16px; padding: 18px 20px; box-shadow: var(--shadow); }
+.choice h3 { margin: 10px 0 6px; font-size: 1.3rem; }
+.choice p { margin: 0; color: #283548; font-size: 1rem; }
+.choice-tag { display: inline-block; background: var(--sand); color: #92400E; font-weight: 700; font-size: .8rem; text-transform: uppercase; letter-spacing: .05em; padding: 4px 10px; border-radius: 999px; }
+@media (max-width: 760px) { .choice-grid { grid-template-columns: 1fr; } }
+.hub-intro { max-width: 820px; margin-bottom: 28px; }
+.hub-intro h2 { font-size: 1.5rem; }
+.soon-card { opacity: .75; }
+.soon-card .more { background: #F1F5F9; color: var(--muted); }
+.hub-note { font-size: .95rem; color: var(--muted); margin-top: 22px; }
