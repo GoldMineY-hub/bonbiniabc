@@ -23,9 +23,8 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Privacy">
 <meta name="twitter:image" content="https://bonbiniabc.nl/assets/share/home.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -56,7 +55,7 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="/assets/style.css?v=6">
+<link rel="stylesheet" href="/assets/style.css?v=7">
 </head>
 <body>
 
@@ -110,7 +109,7 @@
         <li>Je hoeft geen account aan te maken en we vragen geen persoonsgegevens.</li>
       </ul>
       <h2>Diensten van anderen</h2>
-      <p>De website draait op Cloudflare. Voor de lettertypen gebruiken we Google Fonts. Bij het laden van een pagina kunnen deze diensten technische gegevens zien, zoals je IP-adres, zoals bij vrijwel elke website.</p>
+      <p>De website draait op Cloudflare. De lettertypen staan op onze eigen server, dus we laden niets van Google. Bij het laden van een pagina kan Cloudflare technische gegevens zien, zoals je IP-adres, zoals bij vrijwel elke website.</p>
       <h2>Links naar andere websites</h2>
       <p>In onze gidsen linken we naar officiële websites, zoals die van de overheid van de eilanden. Voor die websites gelden hun eigen privacyregels.</p>
       <h2>Wijzigingen</h2>
@@ -157,7 +156,7 @@
   </div>
 </footer>
 
-<script src="/assets/menu.js?v=2"></script>
+<script src="/assets/menu.js?v=2" defer></script>
 
 </body>
 </html>

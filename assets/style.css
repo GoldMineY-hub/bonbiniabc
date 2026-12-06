@@ -1,3 +1,8 @@
+@font-face { font-family: 'Plus Jakarta Sans'; font-style: normal; font-weight: 500; font-display: swap; src: url('/assets/fonts/plus-jakarta-sans-latin-500-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Plus Jakarta Sans'; font-style: normal; font-weight: 700; font-display: swap; src: url('/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Plus Jakarta Sans'; font-style: normal; font-weight: 800; font-display: swap; src: url('/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Inter'; font-style: normal; font-weight: 400; font-display: swap; src: url('/assets/fonts/inter-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Inter'; font-style: normal; font-weight: 600; font-display: swap; src: url('/assets/fonts/inter-latin-600-normal.woff2') format('woff2'); }
 :root {
   --bg: #FAF9F6;
   --card: #FFFFFF;
@@ -80,8 +85,8 @@ section { padding: 64px 0; }
   padding: 15px 24px; border-radius: 12px; font-weight: 700; font-size: 1.05rem;
   text-decoration: none; transition: background .15s;
 }
-.btn-primary { background: var(--coral); color: #fff; }
-.btn-primary:hover { background: var(--coral-dark); color: #fff; }
+.btn-primary { background: var(--coral-dark); color: #fff; }
+.btn-primary:hover { background: #9A3412; color: #fff; }
 .btn-secondary { background: var(--card); color: var(--sea-dark); border: 2px solid var(--sea); }
 .btn-secondary:hover { background: var(--sea-light); color: var(--sea-dark); }
 
