@@ -516,6 +516,8 @@ td.num { white-space: nowrap; font-weight: 800; color: var(--sea-dark); }
   .collage .c1 { height: 290px; width: 58%; }
   .collage .c2 { height: 160px; }
   .collage .c3 { height: 180px; width: 54%; }
-  .bento { grid-template-columns: 1fr; grid-template-rows: none; grid-auto-rows: 200px; }
-  .guide.big { grid-column: auto; height: 300px; }
+  .bento { grid-template-columns: 1fr; grid-template-rows: none; grid-auto-rows: auto; }
+  .guide { min-height: 210px; }
+  .guide.big { grid-column: auto; min-height: 340px; }
+  .guide.big .guide-text h3 { font-size: 1.6rem; }
 }
