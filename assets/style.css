@@ -437,3 +437,7 @@ td.num { white-space: nowrap; font-weight: 800; color: var(--sea-dark); }
   .has-photo .hero-inner { grid-template-columns: 1fr; gap: 24px; }
   .hero-photo figcaption { text-align: left; }
 }
+.hero-photo img.portrait { aspect-ratio: 4 / 5; max-height: 520px; }
+.article-photo { margin: 22px 0 26px; }
+.article-photo img { width: 100%; height: auto; display: block; border-radius: 18px; box-shadow: var(--shadow); max-height: 560px; object-fit: cover; }
+.article-photo figcaption { font-size: .92rem; color: var(--muted); margin-top: 8px; }
