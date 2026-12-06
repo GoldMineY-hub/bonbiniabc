@@ -561,7 +561,7 @@ td.num { white-space: nowrap; font-weight: 800; color: var(--sea-dark); }
 .req-unit { display: block; font-size: .98rem; opacity: .95; margin-top: 4px; position: relative; }
 .req-body { display: flex; flex-direction: column; flex: 1; padding: 22px 24px 24px; }
 .req-body h3 { margin: 0 0 8px; font-size: 1.4rem; }
-.req-body p { margin: 0 0 16px; color: var(--muted); font-size: 1.02rem; line-height: 1.55; }
+.req-body p { flex: 1; margin: 0 0 16px; color: var(--muted); font-size: 1.02rem; line-height: 1.55; }
 .req-when { display: inline-flex; align-items: center; gap: 8px; align-self: flex-start; background: var(--sea-light); color: var(--sea-dark); font-weight: 600; font-size: .95rem; padding: 7px 12px; border-radius: 10px; margin-bottom: 20px; }
 .req-more { margin-top: auto; padding-top: 16px; border-top: 1px solid var(--line); font-weight: 700; color: var(--sea); display: flex; justify-content: space-between; align-items: center; font-size: 1.05rem; }
 .req-more span { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--sea-light); transition: background .18s, color .18s, transform .18s; }
@@ -636,3 +636,4 @@ td.num { white-space: nowrap; font-weight: 800; color: var(--sea-dark); }
   .soon-tiles { grid-template-columns: 1fr; }
   .soon-tile { height: 180px; }
 }
+@media (min-width: 1001px) and (max-width: 1240px) { .req-when { font-size: .85rem; padding: 7px 10px; } .req-head, .req-body { padding-left: 20px; padding-right: 20px; } }
