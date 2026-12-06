@@ -441,3 +441,6 @@ td.num { white-space: nowrap; font-weight: 800; color: var(--sea-dark); }
 .article-photo { margin: 22px 0 26px; }
 .article-photo img { width: 100%; height: auto; display: block; border-radius: 18px; box-shadow: var(--shadow); max-height: 560px; object-fit: cover; }
 .article-photo figcaption { font-size: .92rem; color: var(--muted); margin-top: 8px; }
+.soon { margin-top: 40px; background: var(--card); border: 1px dashed #CBD5E1; border-radius: 18px; padding: 22px 26px; }
+.soon h2 { font-size: 1.2rem; margin: 0 0 10px; }
+.soon ul { margin: 0; padding-left: 1.2em; color: var(--muted); display: grid; gap: 4px; }
