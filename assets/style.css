@@ -98,11 +98,11 @@ section { padding: 64px 0; }
 .art-a { background: linear-gradient(180deg, #BAE6FD, #7DD3FC); }
 .art-b { background: linear-gradient(180deg, #A5F3FC, #22D3EE); }
 .art-c { background: linear-gradient(180deg, #99F6E4, #2DD4BF); }
-.island-body { padding: 20px 22px 24px; }
+.island-body { padding: 20px 22px 24px; display: flex; flex-direction: column; flex: 1; }
 .island-body h3 { font-size: 1.55rem; margin-bottom: 6px; }
 .tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 14px; padding: 0; list-style: none; }
 .tags li { background: var(--sea-light); color: var(--sea-dark); font-weight: 600; font-size: .92rem; padding: 5px 12px; border-radius: 999px; }
-.island-body .more { font-weight: 700; color: var(--sea); }
+.island-body .more { font-weight: 700; color: var(--sea); margin-top: auto; }
 
 /* Before you go */
 .before { background: var(--card); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
