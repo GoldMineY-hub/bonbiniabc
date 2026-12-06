@@ -194,7 +194,7 @@ section { padding: 64px 0; }
   background: var(--sea-light); display: grid; place-items: center;
   color: var(--sea-dark); font-weight: 700; text-align: center; font-size: .9rem; padding: 14px;
 }
-.author .label { color: var(--coral-dark); font-weight: 700; text-transform: uppercase; letter-spacing: .05em; font-size: .9rem; margin-bottom: 4px; }
+.author .label, .about-body .label { color: var(--coral-dark); font-weight: 700; text-transform: uppercase; letter-spacing: .05em; font-size: .9rem; margin-bottom: 4px; }
 .promise { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 8px; }
 .promise li { display: flex; gap: 10px; align-items: flex-start; }
 .promise li::before { content: "✓"; color: var(--sea); font-weight: 800; }
@@ -520,4 +520,29 @@ td.num { white-space: nowrap; font-weight: 800; color: var(--sea-dark); }
   .guide { min-height: 210px; }
   .guide.big { grid-column: auto; min-height: 340px; }
   .guide.big .guide-text h3 { font-size: 1.6rem; }
+}
+
+/* Home: over de makers v2 */
+.about-home { padding-top: 0; }
+.about-panel { display: grid; grid-template-columns: 400px 1fr; gap: 48px; align-items: center; background: linear-gradient(135deg, #FFFFFF 0%, #F0F9FB 100%); border: 1px solid var(--line); border-radius: 28px; padding: 28px 44px 28px 28px; box-shadow: 0 10px 30px rgba(14,116,144,.08); }
+.about-visual { position: relative; height: 460px; border-radius: 22px; overflow: hidden; }
+.about-visual img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.about-credit { position: absolute; top: 14px; right: 14px; background: rgba(15,43,54,.65); color: #fff; font-size: .85rem; font-weight: 600; padding: 4px 10px; border-radius: 999px; backdrop-filter: blur(4px); }
+.about-badge { position: absolute; left: 16px; right: 16px; bottom: 16px; display: flex; align-items: center; gap: 12px; background: rgba(255,255,255,.94); backdrop-filter: blur(6px); border-radius: 16px; padding: 12px 14px; box-shadow: 0 6px 20px rgba(0,0,0,.15); }
+.about-badge strong { display: block; font-size: 1.05rem; color: var(--text); }
+.about-badge small { display: block; color: var(--muted); font-size: .92rem; }
+.about-badge .avatars span { width: 40px; height: 40px; font-size: 1rem; }
+.about-body h2 { margin: 6px 0 14px; }
+.about-lead { font-size: 1.12rem; color: var(--muted); margin-bottom: 24px; }
+.about-points { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 26px; }
+.about-point { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+.about-point strong { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 1.05rem; color: var(--text); }
+.about-point p { margin: 4px 0 0; font-size: .98rem; color: var(--muted); line-height: 1.5; }
+.ap-icon { width: 42px; height: 42px; border-radius: 12px; background: var(--sea-light); color: var(--sea); display: grid; place-items: center; }
+@media (max-width: 1000px) {
+  .about-panel { grid-template-columns: 1fr; padding: 20px; gap: 26px; }
+  .about-visual { height: 340px; }
+  .about-points { grid-template-columns: 1fr; }
+  .about-point { flex-direction: row; align-items: flex-start; }
+  .ap-icon { flex-shrink: 0; }
 }
