@@ -1,2 +1,4 @@
 /downloads/*
   X-Robots-Tag: noindex
+/mailtmp/*
+  X-Robots-Tag: noindex
