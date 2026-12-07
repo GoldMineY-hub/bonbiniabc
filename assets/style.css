@@ -682,3 +682,5 @@ td.num { white-space: nowrap; font-weight: 800; color: var(--sea-dark); }
 .dl-card { display: grid; grid-template-columns: 150px 1fr; gap: 26px; align-items: center; padding: 24px 26px; border-radius: 24px; background: linear-gradient(135deg, #FEF3C7 0%, #FFF7ED 100%); border: 1px solid #FCD9A0; margin-bottom: 24px; }
 .dl-card h2 { margin: 0 0 8px; }
 @media (max-width: 640px) { .dl-card { grid-template-columns: 1fr; } .dl-card .spiek-art { width: 150px; margin: 0 auto; } }
+
+.spiek-msg { margin: 10px 0 0; padding: 10px 14px; border-radius: 10px; background: #FEE2E2; color: #991B1B; font-weight: 600; }

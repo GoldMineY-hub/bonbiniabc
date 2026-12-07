@@ -33,3 +33,31 @@ btn.addEventListener('click', function () {
   }, { rootMargin: '-90px 0px -70% 0px' });
   Object.keys(map).forEach(function (id) { var el = document.getElementById(id); if (el) obs.observe(el); });
 })();
+
+/* Spiekbrief aanmelden via Brevo */
+document.querySelectorAll('.spiek-form').forEach(function (form) {
+  form.addEventListener('submit', function (e) {
+    if (!window.fetch) return;
+    e.preventDefault();
+    var box = form.parentNode;
+    var msg = box.querySelector('.spiek-msg');
+    var btn = form.querySelector('button');
+    var label = btn.textContent;
+    btn.disabled = true; btn.textContent = 'Even geduld...';
+    var data = new URLSearchParams(new FormData(form));
+    fetch(form.action, { method: 'POST', body: data })
+      .then(function (r) { return r.json().catch(function () { return { success: r.ok }; }); })
+      .then(function (j) {
+        if (j && j.success) { window.location.href = '/spiekbrief/check-je-mail/'; return; }
+        var t = 'Er ging iets mis. Probeer het nog eens.';
+        if (j && j.errors) { var k = Object.keys(j.errors); if (k.length) t = j.errors[k[0]]; }
+        else if (j && j.message && j.message !== 'Invalid token') t = j.message;
+        msg.textContent = t; msg.hidden = false;
+        btn.disabled = false; btn.textContent = label;
+      })
+      .catch(function () {
+        msg.textContent = 'Er ging iets mis. Probeer het nog eens.'; msg.hidden = false;
+        btn.disabled = false; btn.textContent = label;
+      });
+  });
+});
