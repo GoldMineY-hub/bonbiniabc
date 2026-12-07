@@ -703,3 +703,10 @@ td.num { white-space: nowrap; font-weight: 800; color: var(--sea-dark); }
   .spiek-when span { white-space: normal; font-size: .92rem; padding: 10px 6px; }
 }
 .callout strong, .callout a, .article p a { overflow-wrap: anywhere; }
+
+/* Hub: gidsen onder een categorie */
+.hub-guides-wrap { margin: 40px 0 8px; }
+.hub-guides-wrap h2 { margin: 0 0 14px; }
+.hub-guides { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.hub-guides .guide { min-height: 260px; }
+@media (max-width: 600px) { .hub-guides { grid-template-columns: 1fr; } .hub-guides .guide { min-height: 220px; } }
