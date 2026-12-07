@@ -46,7 +46,7 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="/assets/style.css?v=9">
+<link rel="stylesheet" href="/assets/style.css?v=11">
 </head>
 <body>
 
@@ -181,9 +181,16 @@
         <div class="spiek-body">
           <span class="spiek-tag">Gratis download</span>
           <h2 id="spiek-title-1">De Spiekbrief voor de ABC-eilanden</h2>
-          <p>Alle formulieren, bedragen en officiële websites voor Aruba, Bonaire en Curaçao op één pagina. Handig op je telefoon. Veranderen de regels, dan mailen we je de nieuwe versie.</p>
+          <p>Alle formulieren, bedragen en officiële websites voor Aruba, Bonaire en Curaçao op één pagina. Daarna sturen we je tips die passen bij jouw reis.</p>
           <form class="spiek-form" method="POST" action="https://a5130788.sibforms.com/serve/MUIFADailxkIVwqhxVRnoU4qhD6YFs-_JvV04UYEFKK0Wf9mDDKKk5kmvKF8aNpFKA-dQ1oU2zNQjI62r_oS7U2WKUnBbc9FFszsCKl17Y25NcbIxrBlFhIoLWL3u0TcwfYiY4MFcVoAVSo1ugTbcHBiPsl4HSJqrseI3QiH9iTAVyS-qSHorvBi1F1pJjBsMT0__Oyl4jF6Ub3PhQ==">
-            <label class="sr-only" for="spiek-email-1">Je e-mailadres</label>
+            <fieldset class="spiek-when">
+        <legend>Wanneer vertrek je?</legend>
+        <label><input type="radio" name="VERTREK" value="binnen-2-weken" required><span>Binnen 2 weken</span></label>
+        <label><input type="radio" name="VERTREK" value="binnen-2-maanden"><span>Binnen 2 maanden</span></label>
+        <label><input type="radio" name="VERTREK" value="later"><span>Later</span></label>
+        <label><input type="radio" name="VERTREK" value="nog-niet-geboekt"><span>Nog niet geboekt</span></label>
+      </fieldset>
+      <label class="sr-only" for="spiek-email-1">Je e-mailadres</label>
             <input id="spiek-email-1" type="email" name="EMAIL" placeholder="Je e-mailadres" autocomplete="email" required>
             <input type="text" name="email_address_check" value="" class="sp-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
             <input type="hidden" name="locale" value="nl">
@@ -191,7 +198,7 @@
             <button type="submit">Stuur mij de Spiekbrief</button>
           </form>
           <p class="spiek-msg" role="alert" hidden></p>
-          <p class="spiek-small">Je krijgt eerst een mail om je aanmelding te bevestigen. Afmelden kan altijd. Lees ons <a href="/privacy/">privacybeleid</a>.</p>
+          <p class="spiek-small">Je krijgt eerst een mail om te bevestigen. Daarna mailen we je hooguit om de 2 weken. Afmelden kan altijd. Lees ons <a href="/privacy/">privacybeleid</a>.</p>
         </div>
       </aside>
     </div>
