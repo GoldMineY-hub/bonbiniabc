@@ -63,7 +63,7 @@ document.querySelectorAll('.spiek-form').forEach(function (form) {
 });
 
 /* Spiekbrief-knop: op een pagina met aanmeldbox scroll je ernaartoe */
-document.querySelectorAll('.nav-cta').forEach(function (a) {
+document.querySelectorAll('.nav-cta, .js-spiek').forEach(function (a) {
   a.addEventListener('click', function (e) {
     var box = document.querySelector('.spiek-box');
     if (!box) return;
