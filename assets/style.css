@@ -711,3 +711,9 @@ td.num { white-space: nowrap; font-weight: 800; color: var(--sea-dark); }
 @media (max-width: 900px) and (min-width: 601px) { .hub-guides { grid-template-columns: 1fr 1fr; } }
 .hub-guides .guide { min-height: 260px; }
 @media (max-width: 600px) { .hub-guides { grid-template-columns: 1fr; } .hub-guides .guide { min-height: 220px; } }
+
+/* Vertrek-keuzes altijd 2 om 2 */
+.spiek-when { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; max-width: 460px; }
+.spiek-when legend { grid-column: 1 / -1; }
+.spiek-when label { min-width: 0; }
+.spiek-when span { display: block; text-align: center; border-radius: 12px; padding: 10px 8px; }
