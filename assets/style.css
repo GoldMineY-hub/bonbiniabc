@@ -768,3 +768,25 @@ td.num { white-space: nowrap; font-weight: 800; color: var(--sea-dark); }
   .footer-col:last-child { grid-column: 1 / -1; }
   .footer-bottom { flex-direction: column; gap: 6px; }
 }
+
+/* Beste reistijd hub */
+.hub-block { margin-top: 56px; }
+.hub-block h2 { margin: 0 0 8px; }
+.climate-tile.busy .ct-icon { background: #FFE4E6; color: #BE123C; }
+.climate-tile.calm .ct-icon { background: #DCFCE7; color: #15803D; }
+.climate-tile.party .ct-icon { background: #FFEDD5; color: #C2410C; }
+.rain-map-wrap { background: var(--card); border: 1px solid var(--line); border-radius: 22px; box-shadow: var(--shadow); padding: 18px; max-width: 720px; }
+.rain-map { display: grid; grid-template-columns: 1.3fr 1fr 1fr 1fr; gap: 6px; align-items: center; }
+.rm-h { font-size: .85rem; font-weight: 800; text-transform: uppercase; letter-spacing: .05em; text-align: center; padding: 2px 0 6px; color: var(--muted); }
+.rm-h:first-child { text-align: left; padding-left: 6px; }
+.rm-h.ia { color: #C2410C; } .rm-h.ic { color: #0E7490; } .rm-h.ib { color: #BE185D; }
+.rm-m { font-weight: 600; padding-left: 6px; font-size: .98rem; }
+.rm-c { text-align: center; font-weight: 700; border-radius: 10px; padding: 9px 4px; font-size: 1rem; }
+.r0 { background: #FEF3C7; color: #92400E; }
+.r1 { background: #E0F2FE; color: #075985; }
+.r2 { background: #BAE6FD; color: #075985; }
+.r3 { background: #7DD3FC; color: #0C4A6E; }
+.r4 { background: #0EA5E9; color: #fff; }
+.rain-legend { display: flex; align-items: center; gap: 8px; font-size: .88rem; color: var(--muted); margin: 8px 6px 2px; }
+.rain-legend span { width: 22px; height: 14px; border-radius: 4px; display: inline-block; }
+@media (max-width: 600px) { .rain-map-wrap { padding: 12px; } .rain-map { gap: 4px; grid-template-columns: 1.2fr 1fr 1fr 1fr; } .rm-h { font-size: .7rem; letter-spacing: 0; } .rm-m { font-size: .9rem; padding-left: 2px; } .rm-c { padding: 8px 2px; font-size: .95rem; } }
