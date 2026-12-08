@@ -61,3 +61,18 @@ document.querySelectorAll('.spiek-form').forEach(function (form) {
       });
   });
 });
+
+/* Spiekbrief-knop: op een pagina met aanmeldbox scroll je ernaartoe */
+document.querySelectorAll('.nav-cta').forEach(function (a) {
+  a.addEventListener('click', function (e) {
+    var box = document.querySelector('.spiek-box');
+    if (!box) return;
+    e.preventDefault();
+    if (menu) { menu.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); }
+    box.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    box.classList.add('flash');
+    setTimeout(function () { box.classList.remove('flash'); }, 1800);
+    var first = box.querySelector('.spiek-when input') || box.querySelector('input[type=email]');
+    setTimeout(function () { if (first) first.focus({ preventScroll: true }); }, 700);
+  });
+});
