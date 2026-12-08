@@ -707,8 +707,7 @@ td.num { white-space: nowrap; font-weight: 800; color: var(--sea-dark); }
 /* Hub: gidsen onder een categorie */
 .hub-guides-wrap { margin: 40px 0 8px; }
 .hub-guides-wrap h2 { margin: 0 0 14px; }
-.hub-guides { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-@media (max-width: 900px) and (min-width: 601px) { .hub-guides { grid-template-columns: 1fr 1fr; } }
+.hub-guides { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 .hub-guides .guide { min-height: 260px; }
 @media (max-width: 600px) { .hub-guides { grid-template-columns: 1fr; } .hub-guides .guide { min-height: 220px; } }
 
