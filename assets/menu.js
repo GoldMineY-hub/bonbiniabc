@@ -47,6 +47,7 @@ document.querySelectorAll('.spiek-form').forEach(function (form) {
     btn.disabled = true; btn.textContent = 'Even geduld...';
     var data = new URLSearchParams(new FormData(form));
     data.set('ts', String(t0)); data.set('js', 'ok-' + (t0 % 9973));
+    data.set('page', location.pathname);
     fetch(form.action, { method: 'POST', body: data })
       .then(function (r) { return r.json().catch(function () { return { success: r.ok }; }); })
       .then(function (j) {

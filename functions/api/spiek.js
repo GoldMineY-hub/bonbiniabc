@@ -14,7 +14,7 @@ async function overLimit(key, max) {
   return false;
 }
 
-export async function onRequestPost({ request }) {
+export async function onRequestPost({ request, env }) {
   let fd;
   try { fd = await request.formData(); } catch (e) { return json({ success: false }, 400); }
 
@@ -32,7 +32,30 @@ export async function onRequestPost({ request }) {
   if (await overLimit('em/' + email, 1)) return json({ success: true });
   if (await overLimit('ip/' + ip, 3)) return json({ success: true });
 
-  fd.delete('ts'); fd.delete('js');
+  // Met een API-sleutel melden we aan via de Brevo-koppeling (dubbele bevestiging, template 63, lijst 11).
+  if (env && env.BREVO_API_KEY) {
+    const attrs = {};
+    const vertrek = String(fd.get('VERTREK') || '').slice(0, 40);
+    if (vertrek) attrs.VERTREK = vertrek;
+    const page = String(fd.get('page') || '').slice(0, 120);
+    if (page) attrs.AANMELDPAGINA = page;
+    const r = await fetch('https://api.brevo.com/v3/contacts/doubleOptinConfirmation', {
+      method: 'POST',
+      headers: { 'api-key': env.BREVO_API_KEY, 'content-type': 'application/json', accept: 'application/json' },
+      body: JSON.stringify({
+        email,
+        attributes: attrs,
+        includeListIds: [11],
+        templateId: 63,
+        redirectionUrl: 'https://bonbiniabc.nl/spiekbrief/bevestigd/'
+      })
+    });
+    if (r.ok) return json({ success: true });
+    return json({ success: false, message: 'Er ging iets mis. Probeer het nog eens.' }, 502);
+  }
+
+  // Zonder sleutel: tijdelijk nog via het oude Brevo-formulier.
+  fd.delete('ts'); fd.delete('js'); fd.delete('page');
   const r = await fetch(BREVO, { method: 'POST', body: new URLSearchParams(fd) });
   const body = await r.text();
   return new Response(body, { status: r.status, headers: { 'content-type': 'application/json' } });
