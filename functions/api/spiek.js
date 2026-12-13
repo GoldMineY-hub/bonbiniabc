@@ -1,5 +1,4 @@
 // Spiekbrief-aanmelding: filtert bots voordat het verzoek naar Brevo gaat.
-const BREVO = 'https://a5130788.sibforms.com/serve/MUIFADailxkIVwqhxVRnoU4qhD6YFs-_JvV04UYEFKK0Wf9mDDKKk5kmvKF8aNpFKA-dQ1oU2zNQjI62r_oS7U2WKUnBbc9FFszsCKl17Y25NcbIxrBlFhIoLWL3u0TcwfYiY4MFcVoAVSo1ugTbcHBiPsl4HSJqrseI3QiH9iTAVyS-qSHorvBi1F1pJjBsMT0__Oyl4jF6Ub3PhQ==';
 
 const json = (obj, status = 200) =>
   new Response(JSON.stringify(obj), { status, headers: { 'content-type': 'application/json' } });
@@ -32,7 +31,7 @@ export async function onRequestPost({ request, env }) {
   if (await overLimit('em/' + email, 1)) return json({ success: true });
   if (await overLimit('ip/' + ip, 3)) return json({ success: true });
 
-  // Met een API-sleutel melden we aan via de Brevo-koppeling (dubbele bevestiging, template 63, lijst 11).
+  // We melden aan via de Brevo-koppeling (dubbele bevestiging, template 63, lijst 11).
   if (env && env.BREVO_API_KEY) {
     const attrs = {};
     const vertrek = String(fd.get('VERTREK') || '').slice(0, 40);
@@ -54,11 +53,7 @@ export async function onRequestPost({ request, env }) {
     return json({ success: false, message: 'Er ging iets mis. Probeer het nog eens.' }, 502);
   }
 
-  // Zonder sleutel: tijdelijk nog via het oude Brevo-formulier.
-  fd.delete('ts'); fd.delete('js'); fd.delete('page');
-  const r = await fetch(BREVO, { method: 'POST', body: new URLSearchParams(fd) });
-  const body = await r.text();
-  return new Response(body, { status: r.status, headers: { 'content-type': 'application/json' } });
+  return json({ success: false, message: 'Aanmelden lukt even niet. Probeer het later nog eens.' }, 503);
 }
 
 export async function onRequest() {
