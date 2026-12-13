@@ -36,15 +36,17 @@ btn.addEventListener('click', function () {
 
 /* Spiekbrief aanmelden via Brevo */
 document.querySelectorAll('.spiek-form').forEach(function (form) {
+  var t0 = Date.now();
   form.addEventListener('submit', function (e) {
-    if (!window.fetch) return;
     e.preventDefault();
+    if (!window.fetch) return;
     var box = form.parentNode;
     var msg = box.querySelector('.spiek-msg');
     var btn = form.querySelector('button');
     var label = btn.textContent;
     btn.disabled = true; btn.textContent = 'Even geduld...';
     var data = new URLSearchParams(new FormData(form));
+    data.set('ts', String(t0)); data.set('js', 'ok-' + (t0 % 9973));
     fetch(form.action, { method: 'POST', body: data })
       .then(function (r) { return r.json().catch(function () { return { success: r.ok }; }); })
       .then(function (j) {
