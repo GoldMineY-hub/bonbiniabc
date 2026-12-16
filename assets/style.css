@@ -812,3 +812,4 @@ td.num { white-space: nowrap; font-weight: 800; color: var(--sea-dark); }
 .beach-table td:first-child { font-weight: 700; white-space: nowrap; }
 @media (max-width: 600px) { .choose-grid { grid-template-columns: 1fr; } }
 .feature-card + .feature-card { margin-top: 20px; }
+.req-note { display: block; margin: -4px 0 14px; padding: 8px 12px; background: #FFF7ED; border: 1px solid #FED7AA; border-radius: 10px; font-size: .92rem; line-height: 1.4; color: #7C2D12; }
