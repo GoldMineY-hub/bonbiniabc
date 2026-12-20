@@ -875,3 +875,13 @@ td.num { white-space: nowrap; font-weight: 800; color: var(--sea-dark); }
   .nav li.has-sub.has-wide { position: static; }
   .sub-wide { left: auto; right: 0; }
 }
+
+/* Avatar in het auteursblok: R en M */
+.author-photo.author-avatar { display: flex; align-items: center; justify-content: center; padding: 0; background: var(--sea-light); }
+.author-avatar span {
+  width: 58%; aspect-ratio: 1; border-radius: 50%; display: grid; place-items: center;
+  font-family: "Plus Jakarta Sans", sans-serif; font-weight: 800; font-size: 2.2rem; color: #fff;
+  background: var(--sea); border: 4px solid #fff; box-shadow: 0 4px 12px rgba(30,41,59,.12);
+}
+.author-avatar span + span { margin-left: -16%; background: var(--coral); }
+.author.small .author-avatar span { font-size: 1.25rem; border-width: 3px; }
