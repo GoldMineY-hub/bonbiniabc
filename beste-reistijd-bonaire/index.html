@@ -122,7 +122,7 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="/assets/style.css?v=24">
+<link rel="stylesheet" href="/assets/style.css?v=25">
 </head>
 <body>
 
@@ -143,11 +143,58 @@
     <nav class="nav" aria-label="Hoofdmenu">
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu ☰</button>
         <ul id="menu">
-          <li><a href="/aruba-bonaire-of-curacao/">Eiland kiezen</a></li>
-          <li><a href="/inreizen/">Inreizen</a></li>
-          <li><a href="/beste-reistijd/">Beste reistijd</a></li>
-          <li><a href="/vliegen-tussen-abc-eilanden/">Eilandhoppen</a></li>
-          <li><a href="/stranden/">Stranden &amp; doen</a></li>
+          <li><a class="nav-top" href="/aruba-bonaire-of-curacao/">Eiland kiezen</a></li>
+          <li class="has-sub has-wide">
+            <a class="nav-top" href="/inreizen/">Inreizen</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-inreizen" aria-label="Meer over Inreizen"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+            <div class="sub sub-wide" id="sub-inreizen">
+              <a class="sub-hub" href="/inreizen/"><strong>Inreizen</strong><span>Alle formulieren per eiland</span></a>
+              <div class="sub-cols">
+                <div class="sub-col"><span class="sub-h">Formulieren</span>
+                  <a href="/ed-card-aruba/">TRIP Aruba</a>
+                  <a href="/di-card-curacao/">DI-card <small>Curaçao</small></a>
+                  <a href="/toeristenbelasting-bonaire/">Toeristenbelasting <small>Bonaire</small></a>
+                </div>
+                <div class="sub-col"><span class="sub-h">Praktisch</span>
+                  <a href="/paspoort-id-kaart-abc-eilanden/">Paspoort of ID-kaart</a>
+                  <a href="/betalen-abc-eilanden/">Betalen en fooi</a>
+                  <a href="/stekker-stroom-abc-eilanden/">Stekker en stroom</a>
+                  <a href="/auto-huren-curacao/">Auto huren <small>Curaçao</small></a>
+                </div>
+                <div class="sub-col"><span class="sub-h">Eilandhoppen</span>
+                  <a href="/vliegen-tussen-abc-eilanden/">Vliegen tussen de eilanden</a>
+                  <a href="/dagtrip-bonaire-vanuit-curacao/">Dagtrip naar Bonaire</a>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="has-sub is-active">
+            <a class="nav-top" href="/beste-reistijd/">Beste reistijd</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-reistijd" aria-label="Meer over Beste reistijd"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+            <div class="sub" id="sub-reistijd">
+              <a class="sub-hub" href="/beste-reistijd/"><strong>Beste reistijd</strong><span>Alle eilanden naast elkaar</span></a>
+              <div class="sub-cols">
+                <div class="sub-col"><span class="sub-h">Per eiland</span>
+                  <a href="/beste-reistijd-curacao/">Beste reistijd Curaçao</a>
+                  <a href="/beste-reistijd-aruba/">Beste reistijd Aruba</a>
+                  <a href="/beste-reistijd-bonaire/" aria-current="page">Beste reistijd Bonaire</a>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="has-sub">
+            <a class="nav-top" href="/stranden/">Stranden &amp; doen</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-stranden" aria-label="Meer over Stranden &amp; doen"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+            <div class="sub sub-right" id="sub-stranden">
+              <a class="sub-hub" href="/stranden/"><strong>Stranden &amp; doen</strong><span>Alle tips op een rij</span></a>
+              <div class="sub-cols">
+                <div class="sub-col"><span class="sub-h">Curaçao</span>
+                  <a href="/mooiste-stranden-curacao/">De mooiste stranden</a>
+                  <a href="/snorkelen-met-schildpadden-curacao/">Snorkelen met schildpadden</a>
+                </div>
+              </div>
+            </div>
+          </li>
           <li class="nav-cta-item"><a class="nav-cta" href="/spiekbrief/">Gratis Spiekbrief</a></li>
         </ul>
     </nav>
@@ -432,7 +479,7 @@
   </div>
 </footer>
 
-<script src="/assets/menu.js?v=7" defer></script>
+<script src="/assets/menu.js?v=8" defer></script>
 
 </body>
 </html>

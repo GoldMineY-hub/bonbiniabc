@@ -5,6 +5,40 @@ btn.addEventListener('click', function () {
   btn.setAttribute('aria-expanded', open ? 'true' : 'false');
 });
 
+/* Submenu's in het hoofdmenu */
+(function () {
+  var items = document.querySelectorAll('.nav .has-sub');
+  function closeAll(except) {
+    items.forEach(function (li) {
+      if (li === except) return;
+      li.classList.remove('open');
+      var b = li.querySelector('.sub-toggle'); if (b) b.setAttribute('aria-expanded', 'false');
+    });
+  }
+  items.forEach(function (li) {
+    var b = li.querySelector('.sub-toggle');
+    if (!b) return;
+    b.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var open = !li.classList.contains('open');
+      closeAll(li);
+      li.classList.toggle('open', open);
+      b.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+  document.addEventListener('click', function (e) { if (!e.target.closest('.nav')) closeAll(); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    var openLi = document.querySelector('.nav .has-sub.open');
+    closeAll();
+    if (openLi) { var b = openLi.querySelector('.sub-toggle'); if (b) b.focus(); }
+  });
+  if (window.matchMedia('(max-width: 820px)').matches) {
+    var act = document.querySelector('.nav .has-sub.is-active');
+    if (act) { act.classList.add('open'); act.querySelector('.sub-toggle').setAttribute('aria-expanded', 'true'); }
+  }
+})();
+
 (function () {
   var article = document.querySelector('.article');
   if (!article) return;
