@@ -890,3 +890,29 @@ td.num { white-space: nowrap; font-weight: 800; color: var(--sea-dark); }
   .choice-grid:has(> .choice:nth-child(2):last-child),
   .choice-grid:has(> .choice:nth-child(4):last-child) { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* Homepage: alle gidsen, ABC-info, FAQ */
+.all-guides { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 18px; }
+.ag-col { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 18px; box-shadow: var(--shadow); }
+.ag-hub { display: block; text-decoration: none; background: #F0FAFB; border: 1px solid #CDEEF2; border-radius: 12px; padding: 12px 14px; margin-bottom: 8px; }
+.ag-hub strong { display: block; color: var(--sea-dark); font-size: 1.15rem; }
+.ag-hub strong::after { content: " →"; }
+.ag-hub span { display: block; color: var(--muted); font-size: .95rem; }
+.ag-second { margin-top: 14px; }
+.ag-col ul { list-style: none; margin: 0; padding: 0; }
+.ag-col li a { display: block; padding: 9px 6px; border-bottom: 1px solid var(--line); color: var(--text); text-decoration: none; font-weight: 600; }
+.ag-col li:last-child a { border-bottom: 0; }
+.ag-col li a:hover { color: var(--sea-dark); }
+.abc-info { display: grid; grid-template-columns: 1.4fr 1fr; gap: 28px; align-items: start; }
+.abc-info p { font-size: 1.08rem; }
+.bonbini-box { background: linear-gradient(135deg, #FFF7E8, #FFFFFF); border: 1px solid #F6DFB3; border-radius: 18px; padding: 22px; }
+.bonbini-box h2 { font-size: 1.5rem; margin-top: 0; }
+.home-faq .wrap.narrow { max-width: 820px; }
+@media (max-width: 900px) { .all-guides, .abc-info { grid-template-columns: 1fr; } }
+@media (min-width: 901px) {
+  .all-guides { grid-template-columns: repeat(4, 1fr); align-items: stretch; }
+  .ag-wide { grid-column: span 2; }
+  .ag-wide ul { columns: 2; column-gap: 22px; }
+  .ag-wide li { break-inside: avoid; }
+  .ag-wide li a { border-bottom: 1px solid var(--line); }
+}
