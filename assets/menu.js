@@ -33,7 +33,7 @@ btn.addEventListener('click', function () {
     closeAll();
     if (openLi) { var b = openLi.querySelector('.sub-toggle'); if (b) b.focus(); }
   });
-  if (window.matchMedia('(max-width: 820px)').matches) {
+  if (window.matchMedia('(max-width: 900px)').matches) {
     var act = document.querySelector('.nav .has-sub.is-active');
     if (act) { act.classList.add('open'); act.querySelector('.sub-toggle').setAttribute('aria-expanded', 'true'); }
   }
