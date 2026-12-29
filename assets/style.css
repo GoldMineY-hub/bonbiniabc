@@ -916,3 +916,18 @@ td.num { white-space: nowrap; font-weight: 800; color: var(--sea-dark); }
   .ag-wide li { break-inside: avoid; }
   .ag-wide li a { border-bottom: 1px solid var(--line); }
 }
+
+/* Knop: terug naar boven */
+.to-top {
+  position: fixed; right: 20px; bottom: 20px; z-index: 90;
+  width: 48px; height: 48px; border-radius: 50%; border: 0; cursor: pointer;
+  display: grid; place-items: center; background: var(--sea); color: #fff;
+  box-shadow: 0 6px 18px rgba(30,41,59,.25);
+  opacity: 0; visibility: hidden; transform: translateY(12px);
+  transition: opacity .2s, transform .2s, visibility .2s, background .2s;
+}
+.to-top.show { opacity: 1; visibility: visible; transform: none; }
+.to-top:hover { background: var(--sea-dark); }
+.to-top:focus-visible { outline: 3px solid var(--coral); outline-offset: 3px; }
+@media (max-width: 600px) { .to-top { right: 14px; bottom: calc(14px + env(safe-area-inset-bottom)); } }
+@media print { .to-top { display: none; } }
