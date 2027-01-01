@@ -13,7 +13,26 @@ async function overLimit(key, max) {
   return false;
 }
 
+const THROWAWAY = new Set([
+  'mailinator.com', 'guerrillamail.com', 'guerrillamail.net', 'sharklasers.com', '10minutemail.com',
+  'tempmail.com', 'temp-mail.org', 'yopmail.com', 'trashmail.com', 'getnada.com', 'dispostable.com',
+  'maildrop.cc', 'mailnesia.com', 'throwawaymail.com', 'fakeinbox.com', 'mintemail.com', 'mohmal.com',
+  'emailondeck.com', 'tempail.com', 'moakt.com', 'burnermail.io', 'spamgourmet.com'
+]);
+
+// Alleen aanmeldingen vanaf onze eigen site (bots die rechtstreeks posten sturen meestal geen juiste origin mee).
+function vanEigenSite(request) {
+  const origin = request.headers.get('origin') || request.headers.get('referer') || '';
+  try {
+    const host = new URL(origin).hostname.toLowerCase();
+    return host === 'bonbiniabc.nl' || host === 'www.bonbiniabc.nl' || (host.endsWith('.pages.dev') && host.indexOf('bonbini') > -1);
+  } catch (e) { return false; }
+}
+
 export async function onRequestPost({ request, env }) {
+  if (!vanEigenSite(request)) return json({ success: false }, 403);
+  const len = parseInt(request.headers.get('content-length') || '0', 10);
+  if (len > 4096) return json({ success: false }, 413);
   let fd;
   try { fd = await request.formData(); } catch (e) { return json({ success: false }, 400); }
 
@@ -26,6 +45,9 @@ export async function onRequestPost({ request, env }) {
 
   const email = String(fd.get('EMAIL') || '').trim().toLowerCase();
   if (!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/.test(email)) return json({ success: false, message: 'Vul een geldig e-mailadres in.' });
+
+  if (email.length > 254) return json({ success: false, message: 'Vul een geldig e-mailadres in.' });
+  if (THROWAWAY.has(email.split('@')[1])) return json({ success: false, message: 'Gebruik je gewone e-mailadres.' });
 
   const ip = request.headers.get('cf-connecting-ip') || 'onbekend';
   if (await overLimit('em/' + email, 1)) return json({ success: true });
